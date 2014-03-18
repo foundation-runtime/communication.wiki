@@ -276,7 +276,7 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <tr>
 <th>Filter</th>
 <th width="70">Key</th>
-<th>Description</th></tr>
+<th width="500">Description</th></tr>
 <tr>
 <td>AvailabilityFilter</td>
 <td><span>&#60;serviceName&#62;.http.availabilityFilter.isEnabled</span></td>
