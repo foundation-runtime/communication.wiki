@@ -104,14 +104,14 @@ The full set of parameters that you can use in the config.properties is listed h
 <tr>
 <td><span>&#60;apiName&#62;.http.monitoringBaseUri</span></td>
 <td>A list of base Uri&#39;s. This list will be matched against the actual uri being served. If a match is found the base Uri will be used as the ApiName in monitoring of the server connections. It is recommended to not use any RegEx in this context and provide uri prefixes only  - you should define the array like this:
-
-<pre>
-&#60;apiName&#62;.http.monitoringBaseUri.1=/households
-&#60;apiName&#62;.http.monitoringBaseUri.2=/devices
-&#60;apiName&#62;.http.monitoringBaseUri.3=/whatever
+<source lang="ini">
+<apiName>.http.monitoringBaseUri.1=/households
+<apiName>.http.monitoringBaseUri.2=/devices
+<apiName>.http.monitoringBaseUri.3=/whatever
 .
 .
-.</pre>
+.
+</source>
 <b><a href="#Monitoring_Based_On_Basic_Uri" title="">See the below section for more info</a></b></td></tr>
 <tr>
 <td><span>&#60;apiName&#62;.numberOfRetries</span></td>
@@ -305,14 +305,15 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <tr>
 <td><span>&#60;serviceName&#62;.http.monitoringFilter.baseUri</span></td>
 <td>A list of base Uri&#39;s. This list will be matched against the actual uri being served. If a match is found the base Uri will be used as the serviceName in monitoring of the services. It is recommended to not use any RegEx in this context and provide uri prefixes only  - you should define the array like this:
-
-<pre>
-&#60;serviceName&#62;.http.httpMethodFilter.baseUri.1=/households
-&#60;serviceName&#62;.http.httpMethodFilter.baseUri.2=/devices
-&#60;serviceName&#62;.http.httpMethodFilter.baseUri.3=/whatever
+<source lang="ini">
+<serviceName>.http.httpMethodFilter.baseUri.1=/households
+<serviceName>.http.httpMethodFilter.baseUri.2=/devices
+<serviceName>.http.httpMethodFilter.baseUri.3=/whatever
 .
 .
-.</pre></td></tr>
+.
+</source>
+</td></tr>
 <tr>
 <td rowspan="2">HttpMethodFilter</td>
 <td><span>&#60;serviceName&#62;.http.httpMethodFilter.isEnabled</span></td>
@@ -320,14 +321,15 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <tr>
 <td><span>&#60;serviceName&#62;.http.httpMethodFilter.methods</span></td>
 <td>list of HTTP methods that are <b>NOT</b> allowed to be used when accessing the resources - you should define the array like this:
-
-<pre>
-&#60;serviceName&#62;.http.httpMethodFilter.methods.1=GET
-&#60;serviceName&#62;.http.httpMethodFilter.methods.2=POST
-&#60;serviceName&#62;.http.httpMethodFilter.methods.3=PUT
+<source lang="ini">
+<serviceName>.http.httpMethodFilter.methods.1=GET
+<serviceName>.http.httpMethodFilter.methods.2=POST
+<serviceName>.http.httpMethodFilter.methods.3=PUT
 .
 .
-.</pre></td></tr>
+.
+</source>
+</td></tr>
 <tr>
 <td rowspan="2">RequestValidityFilter</td>
 <td><span>&#60;serviceName&#62;.http.requestValidityFilter.isEnabled</span></td>
@@ -346,14 +348,14 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <td><span>&#60;serviceName&#62;.http.traceFilter.textContentTypes</span></td>
 <td>
 <p>Text content types list - Specifies the content types of message bodies to be logged as ascii text when the Trace Filter is enabled and log4j is configured accordingly. If there is no match between the content types in the list and the actual content received in a request/response, the body will be logged according to the default HEX string format. When not using CCP - you should define the array like this:</p>
-
-<pre>
-&#60;serviceName&#62;.http.traceFilter.textContentTypes.1=text/html
-&#60;serviceName&#62;.http.traceFilter.textContentTypes.2=text/xml
-&#60;serviceName&#62;.http.traceFilter.textContentTypes.3=application/json
+<source lang="ini">
+<serviceName>.http.traceFilter.textContentTypes.1=text/html
+<serviceName>.http.traceFilter.textContentTypes.2=text/xml
+<serviceName>.http.traceFilter.textContentTypes.3=application/json
 .
 .
-.</pre>
+.
+</source>
 {{prettywarning}}</td></tr>
 <tr>
 <td><span>&#60;serviceName&#62;.http.traceFilter.printInHex</span></td>
@@ -365,14 +367,14 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <tr>
 <td><span>&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins</span></td>
 <td>list of origins that are allowed to access the resources. Default value is &#39;*&#39;, meaning all origins - you should define the array like this:
-
-<pre>
-&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins.1=
-&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins.2=
-&#60;serviceName&#62;.crossOriginFilter.allowedOrigins.3=
+<source lang="ini">
+<serviceName>.http.crossOriginFilter.allowedOrigins.1=
+<serviceName>.http.crossOriginFilter.allowedOrigins.2=
+<serviceName>.crossOriginFilter.allowedOrigins.3=
 .
 .
-.</pre> </td></tr>
+.</source>
+</td></tr>
 <tr>
 <td><span>&#60;serviceName&#62;.http.crossOriginFilter.allowedMethods</span></td>
 <td>list of HTTP methods that are allowed to be used when accessing the resources - you should define the array like this:
@@ -387,14 +389,15 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <tr>
 <td><span>&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders</span></td>
 <td>list of HTTP headers that are allowed to be specified when accessing the resources - you should define the array like this:
-
-<pre>
-&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders.1=
-&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders.2=
-&#60;serviceName&#62;.crossOriginFilter.allowedHeaders.3=
+<source lang="ini">
+<serviceName>.http.crossOriginFilter.allowedHeaders.1=
+<serviceName>.http.crossOriginFilter.allowedHeaders.2=
+<serviceName>.crossOriginFilter.allowedHeaders.3=
 .
 .
-.</pre></td></tr>
+.
+</source>
+</td></tr>
 <tr>
 <td><span>&#60;serviceName&#62;.http.crossOriginFilter.preflightMaxAge</span></td>
 <td>the number of seconds that preflight requests can be cached by the client</td></tr>
@@ -404,14 +407,15 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <tr>
 <td><span>&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders</span></td>
 <td>list of HTTP headers that are allowed to be exposed on the client - you should define the array like this:
-
-<pre>
-&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders.1=
-&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders.2=
-&#60;serviceName&#62;.crossOriginFilter.exposedHeaders.3=
+<source lang="ini">
+<serviceName>.http.crossOriginFilter.exposedHeaders.1=
+<serviceName>.http.crossOriginFilter.exposedHeaders.2=
+<serviceName>.crossOriginFilter.exposedHeaders.3=
 .
 .
-.</pre></td></tr>
+.
+</source>
+</td></tr>
 <tr>
 <td><span>&#60;serviceName&#62;.http.crossOriginFilter.chainPreflight</span></td>
 <td>if true preflight requests are chained to their target resource for normal handling (as an OPTION request). Otherwise the filter will response to the preflight</td></tr></table></div>
