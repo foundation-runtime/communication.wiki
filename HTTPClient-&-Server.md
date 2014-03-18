@@ -211,7 +211,7 @@ This will take the structure member definition that the http server supports fro
 
 Foundation communication provides a set of filters to the HTTP server. Following are the filter configurations:
 
-| **Filter **    |**Key**    | **Description**                      |
+| **Filter**    |**Key**    | **Description**                      |
 | ---------------- | ---------------- |-------------------------------------------------------------------------------------| 
 | **AvailabilityFilter** | \<serviceName\>.http.availabilityFilter.isEnabled | Determines whether the 'Availability Filter' is enabled or not. **Default value is: true.** |
 | **FlowContextFilter** | \<serviceName\>.http.flowContextFilter.isEnabled | Determines whether the 'FlowContext Filter' is enabled or not. **Default value is: true.** |
