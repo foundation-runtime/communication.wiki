@@ -81,52 +81,52 @@ The full set of parameters that you can use in the config.properties is listed h
 <th width="40">Key</th>
 <th width="500">Description</th></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.&#60;index&#62;.host</span></td>
+<td><span>&#60;apiName&#62;.&#60;index&#62;.host</span></td>
 <td>The host name of the server being invoked.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.&#60;index&#62;.port</span></td>
+<td><span>&#60;apiName&#62;.&#60;index&#62;.port</span></td>
 <td>The port the server is listening on.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.http.connectTimeout</span></td>
+<td><span>&#60;apiName&#62;.http.connectTimeout</span></td>
 <td>The time (in millis) to wait before request is time out in the client. <b>Default value is: 2500</b>.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.http.idleTimeout</span></td>
+<td><span>&#60;apiName&#62;.http.idleTimeout</span></td>
 <td>The timeout (in millis) for idle connections. <b>Default value is: 180000</b>.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.http.maxConnectionsPerAddress</span></td>
+<td><span>&#60;apiName&#62;.http.maxConnectionsPerAddress</span></td>
 <td>The maximum connections kept open per address (address is a server host:port pair). <b>Default value is: 1000</b>.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.http.maxQueueSizePerAddress</span></td>
+<td><span>&#60;apiName&#62;.http.maxQueueSizePerAddress</span></td>
 <td>The maximum queue size of pending requests when all connections in the pool are currently used. <b>Default value is: 1000</b>.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.http.readTimeout</span></td>
+<td><span>&#60;apiName&#62;.http.readTimeout</span></td>
 <td>The time (in millis) to wait before request is time out in the client. <b>Default value is: 5000</b>.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.http.monitoringBaseUri</span></td>
+<td><span>&#60;apiName&#62;.http.monitoringBaseUri</span></td>
 <td>A list of base Uri&#39;s. This list will be matched against the actual uri being served. If a match is found the base Uri will be used as the ApiName in monitoring of the server connections. It is recommended to not use any RegEx in this context and provide uri prefixes only  - you should define the array like this:
 
 <pre>
-&#60;configPrefix&#62;.http.monitoringBaseUri.1=/households
-&#60;configPrefix&#62;.http.monitoringBaseUri.2=/devices
-&#60;configPrefix&#62;.http.monitoringBaseUri.3=/whatever
+&#60;apiName&#62;.http.monitoringBaseUri.1=/households
+&#60;apiName&#62;.http.monitoringBaseUri.2=/devices
+&#60;apiName&#62;.http.monitoringBaseUri.3=/whatever
 .
 .
 .</pre>
 <b><a href="#Monitoring_Based_On_Basic_Uri" title="">See the below section for more info</a></b></td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.numberOfRetries</span></td>
+<td><span>&#60;apiName&#62;.numberOfRetries</span></td>
 <td>The number of times to try and call a server before it will be passivated. Each server will be called several times in case of a failure to be sure that it failed for something that was not random. <b>Default value is: 3</b>.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.retryDelay</span></td>
+<td><span>&#60;apiName&#62;.retryDelay</span></td>
 <td>The time (in millis) to wait between retries. In order to make sure that the server is not temporarily unstable or maybe failed due to a random reason we wait for X milliseconds and try again. It is advised to set a small number here (no more than 1000-5000 milliseconds). <b>Default value is: 500</b>.</td></tr>
 <tr>
-<td><span>&#60;configPrefix&#62;.waitingTime</span></td>
+<td><span>&#60;apiName&#62;.waitingTime</span></td>
 <td>The time (in millis) to wait after a server was passivated before trying to activate it again. This parameter is very important. It is advised to set it for a long period of time. If a server passivated it means that it timed out for X times. This means it is something fatal. It is advised to set this value for at least 60000 milliseconds (1 minute). <b>Default value is: 60000</b>.</td></tr>
 <tr>
 <td><span>service.enableMultiHost</span></td>
 <td>The client high availability will only work when this parameter is set to true. When set to false, no matter what the strategy is, the client will only connect to the first server in the list. This key is used as is without the config prefix prefix. <b>Default value is: true</b>.</td></tr>
 <tr>
-<td><span>service.http.client.exposeStatisticsToMonitor</span></td>
+<td><span>http.client.exposeStatisticsToMonitor</span></td>
 <td>When set to true client requests will be monitored. This key is used as is without the config prefix prefix. <b>Default value is: true</b>.</td></tr></table></div>
 
 
@@ -279,141 +279,141 @@ Foundation communication provides a set of filters to the HTTP server. Following
 <th>Description</th></tr>
 <tr>
 <td>AvailabilityFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.availabilityFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.availabilityFilter.isEnabled</span></td>
 <td>Determines whether the &#39;Availability Filter&#39; is enabled or not. <b>Default value is: true</b>.</td></tr>
 <tr>
 <td>FlowContextFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.flowContextFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.flowContextFilter.isEnabled</span></td>
 <td>Determines whether the &#39;FlowContext Filter&#39; is enabled or not. <b>Default value is: true</b>.</td></tr>
 <tr>
 <td rowspan="2">PingFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.pingFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.pingFilter.isEnabled</span></td>
 <td>Determines whether the &#39;Ping Filter&#39; is enabled or not. <b>Default value is: true</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.pingFilter.enableLogging</span></td>
+<td><span>&#60;serviceName&#62;.http.pingFilter.enableLogging</span></td>
 <td>Determines whether the logging in &#39;Ping Filter&#39; is enabled or not. <b>Default value is: false</b>.</td></tr>
 <tr>
 <td rowspan="4">MonitoringFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.monitoringFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.monitoringFilter.isEnabled</span></td>
 <td>Determines whether the &#39;Monitoring Filter&#39; is enabled or not. <b>Default value is: true</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.monitoringFilter.className</span></td>
+<td><span>&#60;serviceName&#62;.http.monitoringFilter.className</span></td>
 <td>Enables option to replace the monitoring filter. This class must extend MonitoringFilter created by infra and use the same constructor. </td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.monitoringFilter.uniqueUriMonitoringEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.monitoringFilter.uniqueUriMonitoringEnabled</span></td>
 <td>Enables option to instruct the basic MonitoringFilter to create a monitoring service for each unique URI. Should only be used for HTTP server that server a few static uri&#39;s. <b>Default value is: false</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.monitoringFilter.baseUri</span></td>
+<td><span>&#60;serviceName&#62;.http.monitoringFilter.baseUri</span></td>
 <td>A list of base Uri&#39;s. This list will be matched against the actual uri being served. If a match is found the base Uri will be used as the serviceName in monitoring of the services. It is recommended to not use any RegEx in this context and provide uri prefixes only  - you should define the array like this:
 
 <pre>
-service.&#60;serviceName&#62;.http.httpMethodFilter.baseUri.1=/households
-service.&#60;serviceName&#62;.http.httpMethodFilter.baseUri.2=/devices
-service.&#60;serviceName&#62;.http.httpMethodFilter.baseUri.3=/whatever
+&#60;serviceName&#62;.http.httpMethodFilter.baseUri.1=/households
+&#60;serviceName&#62;.http.httpMethodFilter.baseUri.2=/devices
+&#60;serviceName&#62;.http.httpMethodFilter.baseUri.3=/whatever
 .
 .
 .</pre></td></tr>
 <tr>
 <td rowspan="2">HttpMethodFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.httpMethodFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.httpMethodFilter.isEnabled</span></td>
 <td>Determines whether the &#39;Http Method Filter&#39; is enabled or not. <b>Default value is: true</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.httpMethodFilter.methods</span></td>
+<td><span>&#60;serviceName&#62;.http.httpMethodFilter.methods</span></td>
 <td>list of HTTP methods that are <b>NOT</b> allowed to be used when accessing the resources - you should define the array like this:
 
 <pre>
-service.&#60;serviceName&#62;.http.httpMethodFilter.methods.1=GET
-service.&#60;serviceName&#62;.http.httpMethodFilter.methods.2=POST
-service.&#60;serviceName&#62;.http.httpMethodFilter.methods.3=PUT
+&#60;serviceName&#62;.http.httpMethodFilter.methods.1=GET
+&#60;serviceName&#62;.http.httpMethodFilter.methods.2=POST
+&#60;serviceName&#62;.http.httpMethodFilter.methods.3=PUT
 .
 .
 .</pre></td></tr>
 <tr>
 <td rowspan="2">RequestValidityFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.requestValidityFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.requestValidityFilter.isEnabled</span></td>
 <td>Determines whether the &#39;Request Validity Filter&#39; is enabled or not. <b>Default value is: true</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.requestValidityFilter.maxContentLength</span></td>
+<td><span>&#60;serviceName&#62;.http.requestValidityFilter.maxContentLength</span></td>
 <td>maximum content length allowed (enforced by RequestValidityFilter). <b>Default value is: 100000</b>.</td></tr>
 <tr>
 <td rowspan="4">TraceFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.traceFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.traceFilter.isEnabled</span></td>
 <td>Determines whether the &#39;Trace Filter&#39; is enabled or not. <b>Default value is: false</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.traceFilter.maxBodyLength</span></td>
+<td><span>&#60;serviceName&#62;.http.traceFilter.maxBodyLength</span></td>
 <td>maximum body length to be logged when using trace filter. <b>Default value is: 1024</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.traceFilter.textContentTypes</span></td>
+<td><span>&#60;serviceName&#62;.http.traceFilter.textContentTypes</span></td>
 <td>
 <p>Text content types list - Specifies the content types of message bodies to be logged as ascii text when the Trace Filter is enabled and log4j is configured accordingly. If there is no match between the content types in the list and the actual content received in a request/response, the body will be logged according to the default HEX string format. When not using CCP - you should define the array like this:</p>
 
 <pre>
-service.&#60;serviceName&#62;.http.traceFilter.textContentTypes.1=text/html
-service.&#60;serviceName&#62;.http.traceFilter.textContentTypes.2=text/xml
-service.&#60;serviceName&#62;.http.traceFilter.textContentTypes.3=application/json
+&#60;serviceName&#62;.http.traceFilter.textContentTypes.1=text/html
+&#60;serviceName&#62;.http.traceFilter.textContentTypes.2=text/xml
+&#60;serviceName&#62;.http.traceFilter.textContentTypes.3=application/json
 .
 .
 .</pre>
 {{prettywarning}}</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.traceFilter.printInHex</span></td>
+<td><span>&#60;serviceName&#62;.http.traceFilter.printInHex</span></td>
 <td>when set to true binary data will be turned into hex. <b>Default value is: false</b>.</td></tr>
 <tr>
 <td rowspan="8">CrossOriginFilter</td>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.isEnabled</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.isEnabled</span></td>
 <td>Determines whether the &#39;Cross Origin Filter&#39; is enabled or not. <b>Default value is: false</b>.</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins</span></td>
 <td>list of origins that are allowed to access the resources. Default value is &#39;*&#39;, meaning all origins - you should define the array like this:
 
 <pre>
-service.&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins.1=
-service.&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins.2=
-service.&#60;serviceName&#62;.crossOriginFilter.allowedOrigins.3=
+&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins.1=
+&#60;serviceName&#62;.http.crossOriginFilter.allowedOrigins.2=
+&#60;serviceName&#62;.crossOriginFilter.allowedOrigins.3=
 .
 .
 .</pre> </td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.allowedMethods</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.allowedMethods</span></td>
 <td>list of HTTP methods that are allowed to be used when accessing the resources - you should define the array like this:
 
 <pre>
-service.&#60;serviceName&#62;.http.crossOriginFilter.allowedMethods.1=
-service.&#60;serviceName&#62;.http.crossOriginFilter.allowedMethods.2=
-service.&#60;serviceName&#62;.crossOriginFilter.allowedMethods.3=
+&#60;serviceName&#62;.http.crossOriginFilter.allowedMethods.1=
+&#60;serviceName&#62;.http.crossOriginFilter.allowedMethods.2=
+&#60;serviceName&#62;.crossOriginFilter.allowedMethods.3=
 .
 .
 .</pre> </td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders</span></td>
 <td>list of HTTP headers that are allowed to be specified when accessing the resources - you should define the array like this:
 
 <pre>
-service.&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders.1=
-service.&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders.2=
-service.&#60;serviceName&#62;.crossOriginFilter.allowedHeaders.3=
+&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders.1=
+&#60;serviceName&#62;.http.crossOriginFilter.allowedHeaders.2=
+&#60;serviceName&#62;.crossOriginFilter.allowedHeaders.3=
 .
 .
 .</pre></td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.preflightMaxAge</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.preflightMaxAge</span></td>
 <td>the number of seconds that preflight requests can be cached by the client</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.allowCredentials</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.allowCredentials</span></td>
 <td>indicating if the resource allows requests with credentials</td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders</span></td>
 <td>list of HTTP headers that are allowed to be exposed on the client - you should define the array like this:
 
 <pre>
-service.&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders.1=
-service.&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders.2=
-service.&#60;serviceName&#62;.crossOriginFilter.exposedHeaders.3=
+&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders.1=
+&#60;serviceName&#62;.http.crossOriginFilter.exposedHeaders.2=
+&#60;serviceName&#62;.crossOriginFilter.exposedHeaders.3=
 .
 .
 .</pre></td></tr>
 <tr>
-<td><span>service.&#60;serviceName&#62;.http.crossOriginFilter.chainPreflight</span></td>
+<td><span>&#60;serviceName&#62;.http.crossOriginFilter.chainPreflight</span></td>
 <td>if true preflight requests are chained to their target resource for normal handling (as an OPTION request). Otherwise the filter will response to the preflight</td></tr></table></div>
 
 
