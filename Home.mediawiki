@@ -81,7 +81,7 @@ The full set of parameters that you can use in the config.properties is listed h
 <th width="40">Key</th>
 <th width="500">Description</th></tr>
 <tr>
-<td><span><apiName>.<index>.host</span></td>
+<td><span>&#60;apiName&#62;.&#60;index&#62;.host</span></td>
 <td>The host name of the server being invoked.</td></tr>
 <tr>
 <td><span>&#60;apiName&#62;.&#60;index&#62;.port</span></td>
