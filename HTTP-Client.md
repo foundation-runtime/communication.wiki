@@ -101,7 +101,7 @@ Description
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.\<index\>.host</span>
+<span>&lt;apiName&gt;.&lt;index&gt;.host</span>
 
 </td>
 <td>
@@ -111,7 +111,7 @@ The host name of the server being invoked.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.\<index\>.port</span>
+<span>&lt;apiName&gt;.&lt;index&gt;.port</span>
 
 </td>
 <td>
@@ -121,7 +121,7 @@ The port the server is listening on.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.http.connectTimeout</span>
+<span>&lt;apiName&gt;.http.connectTimeout</span>
 
 </td>
 <td>
@@ -132,7 +132,7 @@ The time (in millis) to wait before request is time out in the client.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.http.idleTimeout</span>
+<span>&lt;apiName&gt;.http.idleTimeout</span>
 
 </td>
 <td>
@@ -143,7 +143,7 @@ The timeout (in millis) for idle connections. <b>Default value is:
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.http.maxConnectionsPerAddress</span>
+<span>&lt;apiName&gt;.http.maxConnectionsPerAddress</span>
 
 </td>
 <td>
@@ -154,7 +154,7 @@ host:port pair). <b>Default value is: 1000</b>.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.http.maxQueueSizePerAddress</span>
+<span>&lt;apiName&gt;.http.maxQueueSizePerAddress</span>
 
 </td>
 <td>
@@ -165,7 +165,7 @@ pool are currently used. <b>Default value is: 1000</b>.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.http.readTimeout</span>
+<span>&lt;apiName&gt;.http.readTimeout</span>
 
 </td>
 <td>
@@ -176,7 +176,7 @@ The time (in millis) to wait before request is time out in the client.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.http.monitoringBaseUri</span>
+<span>&lt;apiName&gt;.http.monitoringBaseUri</span>
 
 </td>
 <td>
@@ -202,7 +202,7 @@ section for more info</a></b>
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.numberOfRetries</span>
+<span>&lt;apiName&gt;.numberOfRetries</span>
 
 </td>
 <td>
@@ -215,7 +215,7 @@ failure to be sure that it failed for something that was not random.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.retryDelay</span>
+<span>&lt;apiName&gt;.retryDelay</span>
 
 </td>
 <td>
@@ -229,7 +229,7 @@ value is: 500</b>.
 </tr>
 <tr>
 <td>
-<span>\<apiName\>.waitingTime</span>
+<span>&lt;apiName&gt;.waitingTime</span>
 
 </td>
 <td>
@@ -300,5 +300,4 @@ support.
 Monitoring
 ----------
 
-Currently not support until monitoring library is added to foundation
-library stack.
+We support automatic monitoring of ServerConnections. 
