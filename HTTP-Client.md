@@ -1,6 +1,3 @@
-HTTP Client
-===========
-
 Foundation Communication supports a simple API that wraps standard HTTP
 client interactions. The idea behind the API is to supply an easy-to-use
 modern API that will enable working with multiple implementations. These
