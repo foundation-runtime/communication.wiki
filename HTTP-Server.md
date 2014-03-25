@@ -1,4 +1,3 @@
-
 API
 ---
 
@@ -87,7 +86,7 @@ Description
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.isBlockingChannelConnector</span>
+<span>&lt;serviceName&gt;.http.isBlockingChannelConnector</span>
 
 </td>
 <td>
@@ -100,7 +99,7 @@ here for more info</a> <b>Default value is: false</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.host</span>
+<span>&lt;serviceName&gt;.http.host</span>
 
 </td>
 <td>
@@ -111,7 +110,7 @@ support. <b>Default value is: local ip address</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.port</span>
+<span>&lt;serviceName&gt;.http.port</span>
 
 </td>
 <td>
@@ -121,7 +120,7 @@ http server port. <b>Default value is: 8080</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.minThreads</span>
+<span>&lt;serviceName&gt;.http.minThreads</span>
 
 </td>
 <td>
@@ -132,7 +131,7 @@ minimal number of http server worker threads. <b>Default value is:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.maxThreads</span>
+<span>&lt;serviceName&gt;.http.maxThreads</span>
 
 </td>
 <td>
@@ -143,7 +142,7 @@ maximum number of http server worker threads. <b>Default value is:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.connectionIdleTime</span>
+<span>&lt;serviceName&gt;.http.connectionIdleTime</span>
 
 </td>
 <td>
@@ -154,7 +153,7 @@ idle time (in millis) after which the connection will be closed.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.serviceDescription</span>
+<span>&lt;serviceName&gt;.http.serviceDescription</span>
 
 </td>
 <td>
@@ -164,7 +163,7 @@ A description of the service used for monitoring purposes.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.requestHeaderSize</span>
+<span>&lt;serviceName&gt;.http.requestHeaderSize</span>
 
 </td>
 <td>
@@ -175,7 +174,7 @@ The max header size allowed for incoming requests. <b>Default value is:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.numberOfAcceptors</span>
+<span>&lt;serviceName&gt;.http.numberOfAcceptors</span>
 
 </td>
 <td>
@@ -187,7 +186,7 @@ server. It is advised not to set more than twice the number of cores.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.acceptQueueSize</span>
+<span>&lt;serviceName&gt;.http.acceptQueueSize</span>
 
 </td>
 <td>
@@ -225,7 +224,7 @@ AvailabilityFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.availabilityFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.availabilityFilter.isEnabled</span>
 
 </td>
 <td>
@@ -240,7 +239,7 @@ FlowContextFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.flowContextFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.flowContextFilter.isEnabled</span>
 
 </td>
 <td>
@@ -255,7 +254,7 @@ PingFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.pingFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.pingFilter.isEnabled</span>
 
 </td>
 <td>
@@ -266,7 +265,7 @@ is: true</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.pingFilter.enableLogging</span>
+<span>&lt;serviceName&gt;.http.pingFilter.enableLogging</span>
 
 </td>
 <td>
@@ -281,7 +280,7 @@ MonitoringFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.monitoringFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.monitoringFilter.isEnabled</span>
 
 </td>
 <td>
@@ -292,7 +291,7 @@ value is: true</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.monitoringFilter.className</span>
+<span>&lt;serviceName&gt;.http.monitoringFilter.className</span>
 
 </td>
 <td>
@@ -303,7 +302,7 @@ MonitoringFilter created by infra and use the same constructor.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.monitoringFilter.uniqueUriMonitoringEnabled</span>
+<span>&lt;serviceName&gt;.http.monitoringFilter.uniqueUriMonitoringEnabled</span>
 
 </td>
 <td>
@@ -315,7 +314,7 @@ server that server a few static uri's. <b>Default value is: false</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.monitoringFilter.baseUri</span>
+<span>&lt;serviceName&gt;.http.monitoringFilter.baseUri</span>
 
 </td>
 <td>
@@ -342,7 +341,7 @@ HttpMethodFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.httpMethodFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.httpMethodFilter.isEnabled</span>
 
 </td>
 <td>
@@ -353,7 +352,7 @@ Determines whether the 'Http Method Filter' is enabled or not.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.httpMethodFilter.methods</span>
+<span>&lt;serviceName&gt;.http.httpMethodFilter.methods</span>
 
 </td>
 <td>
@@ -377,7 +376,7 @@ RequestValidityFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.requestValidityFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.requestValidityFilter.isEnabled</span>
 
 </td>
 <td>
@@ -388,7 +387,7 @@ Determines whether the 'Request Validity Filter' is enabled or not.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.requestValidityFilter.maxContentLength</span>
+<span>&lt;serviceName&gt;.http.requestValidityFilter.maxContentLength</span>
 
 </td>
 <td>
@@ -403,7 +402,7 @@ TraceFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.traceFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.traceFilter.isEnabled</span>
 
 </td>
 <td>
@@ -414,7 +413,7 @@ value is: false</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.traceFilter.maxBodyLength</span>
+<span>&lt;serviceName&gt;.http.traceFilter.maxBodyLength</span>
 
 </td>
 <td>
@@ -425,7 +424,7 @@ value is: 1024</b>.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.traceFilter.textContentTypes</span>
+<span>&lt;serviceName&gt;.http.traceFilter.textContentTypes</span>
 
 </td>
 <td>
@@ -449,7 +448,7 @@ using CCP - you should define the array like this:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.traceFilter.printInHex</span>
+<span>&lt;serviceName&gt;.http.traceFilter.printInHex</span>
 
 </td>
 <td>
@@ -464,7 +463,7 @@ CrossOriginFilter
 
 </td>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.isEnabled</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.isEnabled</span>
 
 </td>
 <td>
@@ -475,7 +474,7 @@ Determines whether the 'Cross Origin Filter' is enabled or not.
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.allowedOrigins</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.allowedOrigins</span>
 
 </td>
 <td>
@@ -495,7 +494,7 @@ is '\*', meaning all origins - you should define the array like this:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.allowedMethods</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.allowedMethods</span>
 
 </td>
 <td>
@@ -513,7 +512,7 @@ resources - you should define the array like this:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.allowedHeaders</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.allowedHeaders</span>
 
 </td>
 <td>
@@ -533,7 +532,7 @@ resources - you should define the array like this:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.preflightMaxAge</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.preflightMaxAge</span>
 
 </td>
 <td>
@@ -544,7 +543,7 @@ client
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.allowCredentials</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.allowCredentials</span>
 
 </td>
 <td>
@@ -554,7 +553,7 @@ indicating if the resource allows requests with credentials
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.exposedHeaders</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.exposedHeaders</span>
 
 </td>
 <td>
@@ -574,7 +573,7 @@ should define the array like this:
 </tr>
 <tr>
 <td>
-<span>\<serviceName\>.http.crossOriginFilter.chainPreflight</span>
+<span>&lt;serviceName&gt;.http.crossOriginFilter.chainPreflight</span>
 
 </td>
 <td>
