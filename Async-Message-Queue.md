@@ -49,4 +49,31 @@ consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
 });
 ```
 
-### Configuration
+Configuration
+-------------
+```{.ini}
+#Client connections to HornetQ Server - you can define as many entries as needed
+service.queue.connections.1.host=10.45.37.122
+service.queue.connections.1.port=5445
+service.queue.connections.2.host=10.45.37.123
+service.queue.connections.2.port=5445
+
+#consumer properties
+
+#consumer1 - this is the consumer name that was used in code to initialize a new consumer
+consumer1.queue.name=consumer1
+
+#an optional filter - only messages with proeprties aligned with this filter will be received by this consumer
+consumer1.queue.filter=key1='value2'
+
+#set to true if this consumer is a part of a 1:N consumers (like a topic subscriber)
+consumer1.queue.isSubscription=true
+
+#if isSubscription is set to true, specify here the publisher address name
+consumer1.queue.subscribedTo=myExample
+
+#producer properties
+
+#example is the producer name as supplied in code when initializing a new producer
+example.queue.name=myExample
+```
