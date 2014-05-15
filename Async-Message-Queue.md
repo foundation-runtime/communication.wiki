@@ -29,6 +29,9 @@ producer.sendMessage("hello world!",props);
 ```
 
 ## Consumer
+
+Depending on configuration consumers can be either in a 1:1 form (i.e. producer send message and only one consumer can get it), or 1:n (i.e. many consumers can the same copy although producer sent only once. A.K.A "JMS Topic").
+
 ### Sync Receive
 ```{.java}
 final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
@@ -45,3 +48,5 @@ consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
     }
 });
 ```
+
+### Configuration
