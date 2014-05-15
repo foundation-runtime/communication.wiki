@@ -27,3 +27,21 @@ props.put("key1","value2");
 producer.sendMessage("hello world!",props);
         }
 ```
+
+## Consumer
+### Sync Receive
+```{.java}
+final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
+Message message = consumer.receive(2500);
+system.out.println("got message: " + message.getPayloadAsString()):
+```
+### A-Sync Receive
+```{.java}
+final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
+consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
+    @Override
+    public void onMessage(Message message) {
+        System.out.println("[1] " + message.getPayloadAsString());
+    }
+});
+```
