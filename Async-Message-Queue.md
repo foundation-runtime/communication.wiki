@@ -59,6 +59,7 @@ service.queue.connections.2.host=10.45.37.123
 service.queue.connections.2.port=5445
 
 #consumer properties
+#-------------------
 
 #consumer1 - this is the consumer name that was used in code to initialize a new consumer
 consumer1.queue.name=consumer1
@@ -73,6 +74,7 @@ consumer1.queue.isSubscription=true
 consumer1.queue.subscribedTo=myExample
 
 #producer properties
+#-------------------
 
 #example is the producer name as supplied in code when initializing a new producer
 example.queue.name=myExample
