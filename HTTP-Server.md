@@ -210,13 +210,9 @@ Filter
 
 </th>
 <th width="250">
-Key
-
-</th>
+Key</th>
 <th width="750">
-Description
-
-</th>
+Description</th>
 </tr>
 <tr>
 <td>
