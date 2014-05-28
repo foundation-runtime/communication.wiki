@@ -79,7 +79,7 @@ server definition. Now you only need to override any values you want
 Key
 
 </th>
-<th width="500">
+<th width="750">
 Description
 
 </th>
