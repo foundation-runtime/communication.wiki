@@ -209,11 +209,11 @@ Following are the filter configurations:
 Filter
 
 </th>
-<th width="70">
+<th width="250">
 Key
 
 </th>
-<th width="500">
+<th width="750">
 Description
 
 </th>
