@@ -203,7 +203,7 @@ Foundation communication provides a set of filters to the HTTP server.
 Following are the filter configurations:
 
 <div style="page-break-inside: avoid;">
-<table border="1" cellpadding="2">
+<table border="1" cellpadding="3">
 <tr>
 <th>
 Filter
