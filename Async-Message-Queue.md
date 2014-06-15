@@ -16,7 +16,7 @@ The Main building blocks are:
 Usage Example
 -------------
 
-**_Note: For both producer and consumer, then name is also used as a "configuration prefix" in order to focus the subset of the configuration per producer/consumer. Examples below._**
+**_Note: For both producer and consumer, the name is also used as a "configuration prefix" in order to focus the subset of the configuration per producer/consumer. Examples below._**
 
 ## Producer
 ```{.java}
@@ -64,7 +64,7 @@ service.queue.connections.2.port=5445
 #-------------------
 
 #consumer1 - this is the consumer name that was used in code to initialize a new consumer
-consumer1.queue.name=consumer1
+consumer1.queue.name=consumer1Queue
 
 #an optional filter - only messages with proeprties aligned with this filter will be received by this consumer
 consumer1.queue.filter=key1='value2'
