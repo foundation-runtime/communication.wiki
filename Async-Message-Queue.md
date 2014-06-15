@@ -16,6 +16,8 @@ The Main building blocks are:
 Usage Example
 -------------
 
+**_Note: For both producer and consumer, then name is also used as a "configuration prefix" in order to focus the subset of the configuration per producer/consumer. Examples below._**
+
 ## Producer
 ```{.java}
 final MessageProducer producer = HornetQMessagingFactory.createProducer("example");
