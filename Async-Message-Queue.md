@@ -53,6 +53,24 @@ consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
 
 Configuration
 -------------
+
+### Consumer Configuration
+| Name                        | Description | Default Value|
+| --------------------------- |----------| ---------|
+| \<consumer-name\>.queue.name| Optional queue name. | when not set, by default the component name and instance id will be used |
+| \<consumer-name\>.queue.filter| Optional filter string|   N/A |
+| \<consumer-name\>.queue.isSubscription| set to true if this consumer is a 'Topic Consumer'      |   false |
+| \<consumer-name\>.queue.subscribedTo| if '' set to true specify here the address used by the producer when publishing a message      |   N/A |
+| \<consumer-name\>.queue.isDurable| sets the consumer to be durable. i.e. survive restarts.   |   true |
+
+### Producer Configuration
+| Name                        | Description | Default Value|
+| --------------------------- |----------| ---------|
+| \<producer-name\>.queue.name| Mandatory Queue/Address name. | N/A |
+| \<producer-name\>.queue.isDurable| sets the producer to be durable. i.e. survive restarts.   |   true |
+
+### Configuration Example
+
 ```{.ini}
 #Client connections to HornetQ Server - you can define as many entries as needed
 service.queue.connections.1.host=10.45.37.122
