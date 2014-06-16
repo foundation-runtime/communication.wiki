@@ -23,7 +23,7 @@ JettyHttpServerFactory.stopHttpServer.
 
 ### Filters
 
-CAB communication brings a set of filters with the HTTP server:
+Foundation-runtime communication brings a set of filters with the HTTP server:
 
 -   **HTTP Method Filter**: Rejects the request with "Method Not
     Allowed" (405) HTTP status, if the client is trying to access the
