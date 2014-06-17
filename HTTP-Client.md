@@ -257,7 +257,7 @@ is without the config prefix prefix. <b>Default value is: true</b>.
 </tr>
 <tr>
 <td>
-<span>http.client.exposeStatisticsToMonitor</span>
+<span>http.exposeStatisticsToMonitor</span>
 
 </td>
 <td>
