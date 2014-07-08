@@ -266,6 +266,16 @@ is without the config prefix prefix. <b>Default value is: true</b>.
 
 </td>
 </tr>
+<tr>
+<td>
+<span>http.autoCloseable</span>
+
+</td>
+<td>
+Set to true if you want to client to close automatically and release the connection even before consuming the content. Note: you may need to disable this and call close directly if you want to work with the inputstream using streaming style.<b>Default value is: true</b>.
+
+</td>
+</tr>
 </table>
 </div>
 Usage example for HTTP Client:
