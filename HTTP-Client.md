@@ -32,7 +32,10 @@ executeDirect method or execute if in the factory you instructed the
 library to build a non LB client. Calling executeWithLoadBalancer will
 ensure full usage of client side LB.
 
-**_Note:_** **For verifying you are closing and releasing connections back to the pool, if autoCloseable is set to false, you must either consume the entity payload (getResponseAsString, or getResponse) OR call the 'close' API on the response object.**
+**_Note:_** **For verifying you are closing and releasing connections back to the pool, if autoCloseable is set to false, you must either consume the entity payload (getResponseAsString, or getResponse) OR call the 'close' API on the response object.
+
+If autoCloseable is true - it will sliently consumer the response content and cache it in the wrapping response object. If you need streaming you must disab;e the auto-close behavior and call close on the response manually in a finally block.
+**
 
 You should acquire an instance by using the following code. Notice the
 usage of request uri instead of url:
