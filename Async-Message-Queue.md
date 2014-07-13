@@ -51,6 +51,27 @@ consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
 });
 ```
 
+Note: HornetQ Core API is not thread safe, so you may want to consider wrapping the code in a Thread:
+
+```{.java}
+Thread t = new Thread(new Runnable() {
+            @Override
+            public void run() {
+                final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
+consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
+    @Override
+    public void onMessage(Message message) {
+        System.out.println("[1] " + message.getPayloadAsString());
+    }
+});
+            }
+        });
+
+        t.setDaemon(false);
+
+        t.start();
+```
+
 Configuration
 -------------
 
