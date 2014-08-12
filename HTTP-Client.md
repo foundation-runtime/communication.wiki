@@ -281,6 +281,25 @@ Set to true if you want to client to close automatically and release the connect
 
 </td>
 </tr>
+
+<tr>
+<td>http.keyStorePath</td>
+<td>For SSL support. Path to keystore file.</td>
+</tr>
+<tr>
+<td>http.keyStorePassword</td>
+<td>For SSL support. Keystore file password.</td>
+</tr>
+<tr>
+<td>http.trustStorePath</td>
+<td>For SSL support. Path to trust-store file.</td>
+</tr>
+<tr>
+<td>http.trustStorePassword</td>
+<td>For SSL support. Trust-store file password.</td>
+</tr>
+
+
 </table>
 </div>
 Usage example for HTTP Client:
