@@ -95,11 +95,11 @@ listed here:
 <div style="page-break-inside: avoid;">
 <table border="1" cellpadding="2">
 <tr>
-<th width="40">
+<th width="140">
 Key
 
 </th>
-<th width="500">
+<th width="400">
 Description
 
 </th>
