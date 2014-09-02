@@ -249,20 +249,7 @@ advised to set this value for at least 60000 milliseconds (1 minute).
 </tr>
 <tr>
 <td>
-<span>service.enableMultiHost</span>
-
-</td>
-<td>
-The client high availability will only work when this parameter is set
-to true. When set to false, no matter what the strategy is, the client
-will only connect to the first server in the list. This key is used as
-is without the config prefix prefix. <b>Default value is: true</b>.
-
-</td>
-</tr>
-<tr>
-<td>
-<span>http.exposeStatisticsToMonitor</span>
+<span>&lt;apiName&gt;http.exposeStatisticsToMonitor</span>
 
 </td>
 <td>
@@ -273,7 +260,7 @@ is without the config prefix prefix. <b>Default value is: true</b>.
 </tr>
 <tr>
 <td>
-<span>http.autoCloseable</span>
+<span>&lt;apiName&gt;http.autoCloseable</span>
 
 </td>
 <td>
@@ -283,19 +270,19 @@ Set to true if you want to client to close automatically and release the connect
 </tr>
 
 <tr>
-<td>http.keyStorePath</td>
+<td>&lt;apiName&gt;http.keyStorePath</td>
 <td>For SSL support. Path to keystore file.</td>
 </tr>
 <tr>
-<td>http.keyStorePassword</td>
+<td>&lt;apiName&gt;http.keyStorePassword</td>
 <td>For SSL support. Keystore file password.</td>
 </tr>
 <tr>
-<td>http.trustStorePath</td>
+<td>&lt;apiName&gt;http.trustStorePath</td>
 <td>For SSL support. Path to trust-store file.</td>
 </tr>
 <tr>
-<td>http.trustStorePassword</td>
+<td>&lt;apiName&gt;http.trustStorePassword</td>
 <td>For SSL support. Trust-store file password.</td>
 </tr>
 
