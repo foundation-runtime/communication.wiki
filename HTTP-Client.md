@@ -249,7 +249,7 @@ advised to set this value for at least 60000 milliseconds (1 minute).
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;http.exposeStatisticsToMonitor</span>
+<span>&lt;apiName&gt;.http.exposeStatisticsToMonitor</span>
 
 </td>
 <td>
@@ -260,7 +260,7 @@ is without the config prefix prefix. <b>Default value is: true</b>.
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;http.autoCloseable</span>
+<span>&lt;apiName&gt;.http.autoCloseable</span>
 
 </td>
 <td>
@@ -270,7 +270,7 @@ Set to true if you want to client to close automatically and release the connect
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;http.staleConnectionCheckEnabled</span>
+<span>&lt;apiName&gt;.http.staleConnectionCheckEnabled</span>
 
 </td>
 <td>
@@ -279,19 +279,19 @@ Set to true if you want Client connections to be tested before re-used from the 
 </td>
 </tr>
 <tr>
-<td>&lt;apiName&gt;http.keyStorePath</td>
+<td>&lt;apiName&gt;.http.keyStorePath</td>
 <td>For SSL support. Path to keystore file.</td>
 </tr>
 <tr>
-<td>&lt;apiName&gt;http.keyStorePassword</td>
+<td>&lt;apiName&gt;.http.keyStorePassword</td>
 <td>For SSL support. Keystore file password.</td>
 </tr>
 <tr>
-<td>&lt;apiName&gt;http.trustStorePath</td>
+<td>&lt;apiName&gt;.http.trustStorePath</td>
 <td>For SSL support. Path to trust-store file.</td>
 </tr>
 <tr>
-<td>&lt;apiName&gt;http.trustStorePassword</td>
+<td>&lt;apiName&gt;.http.trustStorePassword</td>
 <td>For SSL support. Trust-store file password.</td>
 </tr>
 
