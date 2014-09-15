@@ -270,7 +270,17 @@ Set to true if you want to client to close automatically and release the connect
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;.http.staleConnectionCheckEnabled</span>
+<span>&lt;apiName&gt;.http.autoCloseable</span>
+
+</td>
+<td>
+Set to true if you want the client to follow redirects automatically.<b>Default value is: false</b>.
+
+</td>
+</tr>
+<tr>
+<td>
+<span>&lt;apiName&gt;.http.followRedirects</span>
 
 </td>
 <td>
