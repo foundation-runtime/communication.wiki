@@ -270,6 +270,16 @@ Set to true if you want to client to close automatically and release the connect
 </tr>
 <tr>
 <td>
+<span>&lt;apiName&gt;.http.staleConnectionCheckEnabled</span>
+
+</td>
+<td>
+Set to true if you want Client connections to be tested before re-used from the pool. Currently supported only in Apache client.Note: can have a performance hit of up to 30 milliseconds per request.<b>Default value is: false</b>.
+
+</td>
+</tr>
+<tr>
+<td>
 <span>&lt;apiName&gt;.http.followRedirects</span>
 
 </td>
