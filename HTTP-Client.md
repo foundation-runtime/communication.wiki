@@ -289,16 +289,6 @@ Set to true if you want the client to follow redirects automatically.<b>Default 
 </td>
 </tr>
 <tr>
-<td>
-<span>&lt;apiName&gt;.http.followRedirects</span>
-
-</td>
-<td>
-Set to true if you want Client connections to be tested before re-used from the pool. Currently supported only in Apache client.<b>Default value is: false</b>.
-
-</td>
-</tr>
-<tr>
 <td>&lt;apiName&gt;.http.keyStorePath</td>
 <td>For SSL support. Path to keystore file.</td>
 </tr>
