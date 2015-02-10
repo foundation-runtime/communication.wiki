@@ -261,17 +261,39 @@ is without the config prefix prefix. <b>Default value is: true</b>.
 <tr>
 <td>
 <span>&lt;apiName&gt;.http.autoCloseable</span>
-
 </td>
 <td>
-Set to true if you want to client to close automatically and release the connection even before consuming the content. Note: you may need to disable this and call close directly if you want to work with the inputstream using streaming style.<b>Default value is: true</b>.
+Set to true if you want the client to close automatically and release the connection even before consuming the content. Note: you may need to disable this and call close directly if you want to work with the inputstream using streaming style.<b>Default value is: true</b>.
 
 </td>
 </tr>
 <tr>
 <td>
+<span>&lt;apiName&gt;.http.autoEncodeUri</span>
+</td>
+<td>
+Set to false if you want the client to not encode URI's automatically. It is the calling API responsability to pass in a fully encoded URI - including query params if such exist.<b>Default value is: true</b>.
+</td>
+</tr>
+<tr>
+<td>
+<span>&lt;apiName&gt;.http.serviceDirectory.isEnabled</span>
+</td>
+<td>
+Set to true if you want the client to work with a Service Directory. If you have a server that meets the API published by the sd-api lib, you can enable it here. More info on sd-api: <b>Default value is: false</b>.
+</td>
+</tr>
+<tr>
+<td>
+<span>&lt;apiName&gt;.http.serviceDirectory.serviceName</span>
+</td>
+<td>
+Set the service name for the service lookup. This value is set by the applicative server you want to access and should have the same value.
+</td>
+</tr>
+<tr>
+<td>
 <span>&lt;apiName&gt;.http.staleConnectionCheckEnabled</span>
-
 </td>
 <td>
 Set to true if you want Client connections to be tested before re-used from the pool. Currently supported only in Apache client.Note: can have a performance hit of up to 30 milliseconds per request.<b>Default value is: false</b>.
