@@ -34,11 +34,12 @@ Foundation-runtime communication brings a set of filters with the HTTP server:
     of the FLOW\_CONTEXT HTTP header, if available, in order to trace
     request across CAB servers. If it is not supplied by the client, the
     filter will create a new FlowContext.
--   **Ping Filter**: If the request contains the NDS-Proxy-Ping header,
+-   **Ping Filter**: If the request contains the 'NDS-Proxy-Ping' header (you can use another header name as needed - see configuration section),
     return 200 without actually processing the request. Good for
     heartbeats, etc.
+    You can disable the PingFilter and in that case a PingServlet is registerd for the /probe uri which will response with 200 OK without any header set.
 
-''' '''{-}Monitoring Filter{-}{\*}-: A filter that wraps calls to
+-   **Monitoring Filter**: A filter that wraps calls to
 standard Foundation monitoring "Services" interface.- Waiting for
 monitoring lib to be integrated in foundation libraries
 
