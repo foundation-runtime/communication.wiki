@@ -280,7 +280,7 @@ Set to false if you want the client to not encode URI's automatically. It is the
 <span>&lt;apiName&gt;.http.serviceDirectory.isEnabled</span>
 </td>
 <td>
-Set to true if you want the client to work with a Service Directory. If you have a server that meets the API published by the sd-api lib, you can enable it here. You can set host and port using Configuration, see service.sd.host and service.sd.port below. (https://github.com/foundation-runtime/service-directory/wiki More info on sd-api).<b>Default value is: false</b>.
+Set to true if you want the client to work with a Service Directory. If you have a server that meets the API published by the sd-api lib, you can enable it here. You can set host and port using Configuration, see service.sd.host and service.sd.port below. <a href="https://github.com/foundation-runtime/service-directory/wiki" title="SD Wiki">More info on sd-api</a>.<b>Default value is: false</b>.
 </td>
 </tr>
 <tr>
