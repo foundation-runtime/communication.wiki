@@ -10,7 +10,7 @@ The Main building blocks are:
 -   Message - Basic message POJO.
 -   MessageConsumer - basic interface that defines API available for message consumers.
 -   MessageProducer - basic interface that defines API available for message producers.
--   HornetQMessagingFactory - This is the main API tp be used to instantiate new consumers and producers. This class supports a Per Thread lifecycle for HornetQ session, consumers and producers
+-   <vendor-specific>MessagingFactory - This is the main API to be used to instantiate new consumers and producers. This class supports a Per Thread lifecycle for HornetQ session, consumers and producers. We also have a RabbitMQ flavor.
 
 
 Usage Example
@@ -20,13 +20,26 @@ Usage Example
 
 ## Producer
 ```{.java}
-final MessageProducer producer = HornetQMessagingFactory.createProducer("example");
-producer.sendMessage("hello world!");
+final MessageProducer hqProducer = HornetQMessagingFactory.createProducer("example");
+hqProducer.sendMessage("hello world!");
 
 //optionally send message properties
 Map<String,Object> props = new HashMap<String,Object>();
 props.put("key1","value2");
-producer.sendMessage("hello world!",props);
+hqProducer.sendMessage("hello world!",props);
+        }
+```
+
+OR
+
+```{.java}
+final final MessageProducer rabbitProducer = RabbitMQMessagingFactory.createProducer("example");
+rabbitProducer .sendMessage("hello world!");
+
+//optionally send message properties
+Map<String,Object> props = new HashMap<String,Object>();
+props.put("key1","value2");
+rabbitProducer .sendMessage("hello world!",props);
         }
 ```
 
@@ -36,14 +49,34 @@ Depending on configuration consumers can be either in a 1:1 form (i.e. producer 
 
 ### Sync Receive
 ```{.java}
-final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
-Message message = consumer.receive(2500);
+final MessageConsumer hqConsumer = HornetQMessagingFactory.createConsumer("consumer1");
+Message message = hqConsumer .receive(2500);
+system.out.println("got message: " + message.getPayloadAsString()):
+```
+
+OR
+
+```{.java}
+final MessageConsumer rabbitConsumer = RabbitMQMessagingFactory.createConsumer("consumer1");
+Message message = rabbitConsumer .receive(2500);
 system.out.println("got message: " + message.getPayloadAsString()):
 ```
 ### A-Sync Receive
 ```{.java}
 final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
 consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
+    @Override
+    public void onMessage(Message message) {
+        System.out.println("[1] " + message.getPayloadAsString());
+    }
+});
+```
+
+OR
+
+```{.java}
+final MessageConsumer rabbitConsumer = RabbitMQMessagingFactory.createConsumer("consumer1");
+rabbitConsumer .registerMessageHandler(new AbstractRabbitMQMessageHandler() {
     @Override
     public void onMessage(Message message) {
         System.out.println("[1] " + message.getPayloadAsString());
@@ -93,7 +126,7 @@ Configuration
 ### Configuration Example
 
 ```{.ini}
-#Client connections to HornetQ Server - you can define as many entries as needed
+#Client connections to HornetQ/RabbitMQ Server - you can define as many entries as needed. Note: Currently only a single RabbitMQ node is supported
 service.queue.connections.1.host=10.45.37.122
 service.queue.connections.1.port=5445
 service.queue.connections.2.host=10.45.37.123
