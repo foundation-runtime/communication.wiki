@@ -105,6 +105,9 @@ consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
         t.start();
 ```
 
+#### A-Sync Receive - preserving order
+The lib has support for preserving message ordering in case you want to handle messages in a thread pool so the the listener thread isn't a bottleneck. For this use either AbstractHornetQConcurrentMessageHandler or AbstractRabbitMQConcurrentMessageHandler as your handler super class. 
+
 Configuration
 -------------
 
