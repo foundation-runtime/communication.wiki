@@ -115,8 +115,9 @@ Configuration
 | Name                        | Description | Default Value|
 | --------------------------- |----------| ---------|
 | \<consumer-name\>.queue.name| Optional queue name. | when not set, by default the component name and instance id will be used |
-| \<consumer-name\>.queue.filter| Optional filter string|   N/A |
+| \<consumer-name\>.queue.filter| Optional filter string - For JMS Applications this is the JMS Selector string. For AMQP you can use this to set the routing key.|   N/A |
 | \<consumer-name\>.queue.isSubscription| set to true if this consumer is a 'Topic Consumer'      |   false |
+| \<consumer-name\>.queue.filters| Optional filters array - This supported in AMQP only for cases you want multiple routing keys. Usage: \<consumer-name\>.queue.filters.1=RK1 \<consumer-name\>.queue.filters.1=RK1 etc.|   N/A |
 | \<consumer-name\>.queue.subscribedTo| if '' set to true specify here the address used by the producer when publishing a message      |   N/A |
 | \<consumer-name\>.queue.isDurable| sets the consumer to be durable. i.e. survive restarts.   |   true |
 
