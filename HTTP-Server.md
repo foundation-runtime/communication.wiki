@@ -91,7 +91,7 @@ Description
 
 </td>
 <td>
-Determins whether BlockingChannelConnector shouls be used. Useful for
+Determins whether BlockingChannelConnector should be used. Useful for
 few busy connections on the server.
 <a class="externallink" href="http://wiki.eclipse.org/Jetty/Reference/Jetty_Architecture" rel="nofollow" title="http://wiki.eclipse.org/Jetty/Reference/Jetty_Architecture">See
 here for more info</a> <b>Default value is: false</b>.
@@ -116,6 +116,38 @@ support. <b>Default value is: local ip address</b>.
 </td>
 <td>
 http server port. <b>Default value is: 8080</b>.
+
+</td>
+</tr>
+
+<tr>
+<td>
+<span>&lt;serviceName&gt;.https.host</span>
+
+</td>
+<td>
+https server host - useful when binding with specific NIC or for VIP
+support. <b>Default value is: local ip address</b>.
+
+</td>
+</tr>
+<tr>
+<td>
+<span>&lt;serviceName&gt;.https.port</span>
+
+</td>
+<td>
+http server port. <b>Default value is: 8090</b>.
+
+</td>
+</tr>
+<tr>
+<td>
+<span>&lt;serviceName&gt;.https.useHttpsOnly</span>
+
+</td>
+<td>
+when set to true and https data is set, server will only expose https interface. <b>Default value is: false</b>.
 
 </td>
 </tr>
