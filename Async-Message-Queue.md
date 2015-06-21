@@ -126,6 +126,7 @@ Configuration
 | --------------------------- |----------| ---------|
 | \<producer-name\>.queue.name| Mandatory Queue/Address name. | N/A |
 | \<producer-name\>.queue.isDurable| sets the producer to be durable. i.e. survive restarts.   |   true |
+| \<producer-name\>.queue.expiration| sets the expiration of messages create by this producer. Value in milliseconds.   |   1800000 |
 
 ### Configuration Example
 
