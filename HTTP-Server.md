@@ -229,6 +229,14 @@ The TCP layer Socket backlog. Used when writes are faster than reads.
 </tr>
 <tr>
 <td>
+<span>&lt;serviceName&gt;.http.sessionManagerEnabled</span>
+</td>
+<td>
+Determines whether the server should enable a session manager.<b>Default value is: false</b>.
+</td>
+</tr>
+<tr>
+<td>
 <span>&lt;serviceName&gt;.http.serviceDirectory.isEnabled</span>
 </td>
 <td>
