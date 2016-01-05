@@ -130,8 +130,8 @@ The port the server is listening on.
 
 </td>
 <td>
-The time (in millis) to wait before request is time out in the client.
-<b>Default value is: 2500</b>.
+The time (in millis) The time to wait before timeouting an attempt to establish a new connection
+<b>Default value is: 5000</b>.
 
 </td>
 </tr>
