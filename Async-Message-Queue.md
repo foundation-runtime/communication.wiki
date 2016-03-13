@@ -132,11 +132,19 @@ Configuration
 ### Configuration Example
 
 ```{.ini}
-#Client connections to HornetQ/RabbitMQ Server - you can define as many entries as needed. Note: Currently only a single RabbitMQ node is supported
-service.queue.connections.1.host=10.45.37.122
-service.queue.connections.1.port=5445
-service.queue.connections.2.host=10.45.37.123
-service.queue.connections.2.port=5445
+#Client connections to HornetQ/RabbitMQ Server - you can define as many entries as needed. Note: Currently only a single RabbitMQ node is supported (or cluster using DNS RoundRobin)
+
+#RabbitMQ
+service.rabbitmq.connections.1.host=10.45.37.122
+service.rabbitmq.connections.1.port=5445
+service.rabbitmq.connections.2.host=10.45.37.123
+service.rabbitmq.connections.2.port=5445
+
+#HornetQ
+service.hornetq.connections.1.host=10.45.37.122
+service.hornetq.connections.1.port=5445
+service.hornetq.connections.2.host=10.45.37.123
+service.hornetq.connections.2.port=5445
 
 #consumer properties
 #-------------------
