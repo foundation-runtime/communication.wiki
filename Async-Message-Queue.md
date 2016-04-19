@@ -112,22 +112,26 @@ Dependencies
 -------------
 
 ### Consumer Dependencies
-```{.ini}
 General:
+```{.ini}
             <dependency>
 	        	<groupId>com.cisco.oss.foundation.queue</groupId>
 	        	<artifactId>queue-api</artifactId>
 				<version>1.0.2-1</version> 				
 	        </dependency>
+```
 
 For RabbitMQ add:
+```{.ini}
              <dependency>
             	<groupId>com.cisco.oss.foundation.queue</groupId>
 				<artifactId>queue-rabbitmq</artifactId>
 				<version>1.0.5-1</version>
             </dependency>       
-			
+```
+		
 For HornetQ 2.2 add:
+```{.ini}
            <dependency>
 	            <groupId>org.hornetq</groupId>
 	            <artifactId>hornetq-core-client</artifactId>
@@ -148,8 +152,10 @@ For HornetQ 2.2 add:
 	        	<artifactId>hornetq-core</artifactId>
 				<version>2.2.21.Final-NDS_2</version> 				
 	        </dependency>
+```
 
 For HornetQ 2.4 add:
+```{.ini}
 		<dependency>
 			<groupId>com.cisco.oss.foundation.queue</groupId>
 			<artifactId>queue-hornetq</artifactId>
