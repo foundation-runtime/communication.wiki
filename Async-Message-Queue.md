@@ -129,6 +129,20 @@ Configuration
 | \<producer-name\>.queue.isPersistent| sets the exchange created by this producer to be be persistent. |   true |
 | \<producer-name\>.queue.expiration| sets the expiration of messages create by this producer. Value in milliseconds.   |   1800000 |
 
+### Consumer configSchema.xml Configuration
+```{.ini}
+		<Parameter name="{consumerName}" type="STRUCTURE" description="consumer" base="queue.consumer.base">
+			<DefaultValue>
+				<StructureValue>
+					<StructureMemberValue name="queue.filter" value="{pointer}" />
+					<StructureMemberValue name="queue.name" value="{consumerName}" />
+					<StructureMemberValue name="queue.isSubscription" value="true" />
+					<StructureMemberValue name="queue.subscribedTo" value="{topic}" />
+				</StructureValue>
+			</DefaultValue>
+		</Parameter>
+```
+
 ### Configuration Example
 
 ```{.ini}
