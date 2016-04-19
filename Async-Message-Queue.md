@@ -93,7 +93,7 @@ Thread t = new Thread(new Runnable() {
                 final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
 consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
     @Override
-    public void onMessage(Message message) {
+    public void process(Message message) {
         System.out.println("[1] " + message.getPayloadAsString());
     }
 });
