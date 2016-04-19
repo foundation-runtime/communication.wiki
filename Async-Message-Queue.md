@@ -66,7 +66,7 @@ system.out.println("got message: " + message.getPayloadAsString()):
 final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
 consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
     @Override
-    public void onMessage(Message message) {
+    public void process(Message message) {
         System.out.println("[1] " + message.getPayloadAsString());
     }
 });
@@ -78,7 +78,7 @@ OR
 final MessageConsumer rabbitConsumer = RabbitMQMessagingFactory.createConsumer("consumer1");
 rabbitConsumer .registerMessageHandler(new AbstractRabbitMQMessageHandler() {
     @Override
-    public void onMessage(Message message) {
+    public void process(Message message) {
         System.out.println("[1] " + message.getPayloadAsString());
     }
 });
