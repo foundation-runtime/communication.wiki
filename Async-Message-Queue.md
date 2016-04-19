@@ -131,16 +131,25 @@ Configuration
 
 ### Consumer configSchema.xml Configuration
 ```{.ini}
-		<Parameter name="{consumerName}" type="STRUCTURE" description="consumer" base="queue.consumer.base">
-			<DefaultValue>
-				<StructureValue>
-					<StructureMemberValue name="queue.filter" value="{pointer}" />
-					<StructureMemberValue name="queue.name" value="{consumerName}" />
-					<StructureMemberValue name="queue.isSubscription" value="true" />
-					<StructureMemberValue name="queue.subscribedTo" value="{topic}" />
-				</StructureValue>
-			</DefaultValue>
-		</Parameter>
+	<Parameter name="{consumerName}" type="STRUCTURE" description="consumer" base="queue.consumer.base">
+		<DefaultValue>
+			<StructureValue>
+				<StructureMemberValue name="queue.filter" value="{pointer}" />
+				<StructureMemberValue name="queue.name" value="{consumerName}" />
+				<StructureMemberValue name="queue.isSubscription" value="true" />
+				<StructureMemberValue name="queue.subscribedTo" value="{topic}" />
+			</StructureValue>
+		</DefaultValue>
+	</Parameter>
+        	<Parameter name="scpm.messageQType" type="STRING" description="Message queue type; HornetQ or RabbitMQ. default=RabbitMQ">
+        	<DefaultValue>
+                <PrimitiveValue value="RabbitMQ"/>
+            </DefaultValue>
+        	<Range>                
+                <StringEnum value="RabbitMQ"/>
+                <StringEnum value="HornetQ"/>
+            </Range> 
+        </Parameter>
 ```
 
 ### Configuration Example
