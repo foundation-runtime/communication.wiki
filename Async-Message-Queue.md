@@ -191,7 +191,9 @@ Configuration
 			</StructureValue>
 		</DefaultValue>
 	</Parameter>
-
+```
+When implementing support for both HornetQ and RabbitMQ, you can also add:
+```{.ini}
 	<Parameter name="{component_name}.messageQType" type="STRING" description="Message queue type; HornetQ or RabbitMQ. default=RabbitMQ">
 		<DefaultValue>
 			<PrimitiveValue value="RabbitMQ"/>
