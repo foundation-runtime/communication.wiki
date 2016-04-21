@@ -78,7 +78,7 @@ OR
 final MessageConsumer rabbitConsumer = RabbitMQMessagingFactory.createConsumer("consumer1");
 rabbitConsumer .registerMessageHandler(new AbstractRabbitMQMessageHandler() {
     @Override
-    public void process(Message message) {
+    public void onMessage(Message message) {
         System.out.println("[1] " + message.getPayloadAsString());
     }
 });
@@ -93,7 +93,7 @@ Thread t = new Thread(new Runnable() {
                 final MessageConsumer consumer = HornetQMessagingFactory.createConsumer("consumer1");
 consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
     @Override
-    public void process(Message message) {
+    public void onMessage(Message message) {
         System.out.println("[1] " + message.getPayloadAsString());
     }
 });
@@ -107,6 +107,7 @@ consumer.registerMessageHandler(new AbstractHornetQMessageHandler() {
 
 #### A-Sync Receive - preserving order
 The lib has support for preserving message ordering in case you want to handle messages in a thread pool so the the listener thread isn't a bottleneck. For this use either AbstractHornetQConcurrentMessageHandler or AbstractRabbitMQConcurrentMessageHandler as your handler super class. 
+When implementing concurrent handler you should implement 'process' instead of 'onMessage'.
 
 Dependencies
 -------------
@@ -117,7 +118,6 @@ General:
             <dependency>
 	        	<groupId>com.cisco.oss.foundation.queue</groupId>
 	        	<artifactId>queue-api</artifactId>
-				<version>1.0.2-1</version> 				
 	        </dependency>
 ```
 
@@ -126,7 +126,6 @@ For RabbitMQ add:
              <dependency>
             	<groupId>com.cisco.oss.foundation.queue</groupId>
 				<artifactId>queue-rabbitmq</artifactId>
-				<version>1.0.5-1</version>
             </dependency>       
 ```
 		
@@ -135,22 +134,18 @@ For HornetQ 2.2 add:
            <dependency>
 	            <groupId>org.hornetq</groupId>
 	            <artifactId>hornetq-core-client</artifactId>
-	            <version>2.2.14.Final</version>
 	        </dependency>
 	        <dependency>
 	            <groupId>org.hornetq</groupId>
 	            <artifactId>hornetq-jms-client</artifactId>
-	            <version>2.2.14.Final</version>
 	        </dependency>	        
             <dependency>
                 <groupId>com.cisco.vss.foundation.queue</groupId>
                 <artifactId>queue-hornetq-jms</artifactId>
-                <version>4.66.0-1</version>
             </dependency>
             <dependency>
 	        	<groupId>org.hornetq</groupId>
-	        	<artifactId>hornetq-core</artifactId>
-				<version>2.2.21.Final-NDS_2</version> 				
+	        	<artifactId>hornetq-core</artifactId>				
 	        </dependency>
 ```
 
@@ -159,7 +154,6 @@ For HornetQ 2.4 add:
 		<dependency>
 			<groupId>com.cisco.oss.foundation.queue</groupId>
 			<artifactId>queue-hornetq</artifactId>
-			<version>1.1.0-1</version>
 		</dependency>
 ```
 
@@ -197,7 +191,8 @@ Configuration
 			</StructureValue>
 		</DefaultValue>
 	</Parameter>
-	<Parameter name="scpm.messageQType" type="STRING" description="Message queue type; HornetQ or RabbitMQ. default=RabbitMQ">
+
+	<Parameter name="{component_name}.messageQType" type="STRING" description="Message queue type; HornetQ or RabbitMQ. default=RabbitMQ">
 		<DefaultValue>
 			<PrimitiveValue value="RabbitMQ"/>
 		</DefaultValue>
