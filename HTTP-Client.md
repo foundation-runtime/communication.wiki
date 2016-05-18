@@ -1,3 +1,4 @@
+# Intro
 Foundation Communication supports a simple API that wraps standard HTTP
 client interactions. The idea behind the API is to supply an easy-to-use
 modern API that will enable working with multiple implementations. These
@@ -7,8 +8,7 @@ implementation are for latest Apache Client and Jetty Client.
 Following is an explanation on how to use and configure the HTTP Client
 instance built by Foundation Infra.
 
-API
----
+# API
 
 The Main building blocks are:
 
@@ -86,8 +86,8 @@ private static class MyResponseHandler implements ResponseCallback<ApacheHttpRes
         clientTest.executeWithLoadBalancer(request, new MyResponseHandler());
 ```
 
-Configuration
--------------
+# Configuration
+
 
 The full set of parameters that you can use in the config.properties is
 listed here:
@@ -359,14 +359,17 @@ supports from the "service.http.base" base and add it to your specific
 http server definition. Now you only need to override any values you
 want (usually, you should at least override the port).
 
-HTTPS Support
--------------
+# HTTPS Support
+
 
 You can pass in the configuration a keystore path and password and
 truststore path and password. Doing so will enable client side ssl
 support.
 
-Monitoring
-----------
+# Monitoring
+
 
 We support automatic monitoring of ServerConnections. 
+
+# Appendix A - Apache extensions
+
