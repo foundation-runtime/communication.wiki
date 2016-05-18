@@ -4,7 +4,7 @@ API
 The API currently provides easy to use wrap over an
 embedded [http://www.eclipse.org/jetty/ Jetty
 server](http://www.eclipse.org/jetty/ Jetty server "wikilink"). We
-currently support both latest Jetty 9 and latest Jetty 8.
+currently support bseoth latest Jetty 9 and latest Jetty 8.
 
 The idea behind this library is to support common configuration options
 for HTTP servers as well add support for a common set of filters as
@@ -233,6 +233,14 @@ The TCP layer Socket backlog. Used when writes are faster than reads.
 </td>
 <td>
 Determines whether the server should enable a session manager.<b>Default value is: false</b>.
+</td>
+</tr>
+<tr>
+<td>
+<span>&lt;serviceName&gt;.http.multiPartEnabled</span>
+</td>
+<td>
+Set to true to add multi part config element to your servlets on this server.<b>Default value is: false</b>.
 </td>
 </tr>
 <tr>
