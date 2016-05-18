@@ -372,4 +372,20 @@ support.
 We support automatic monitoring of ServerConnections. 
 
 # Appendix A - Apache extensions
+In some cases you may want to use some specific Apache client features. One of these features could be a custom Apache client HttpEntity Object. 
 
+Regular Httprequest only support string or byte array payloads. If you need any other support (e.g. MultiPart), you can set a custom ApacheHttpRequest:
+
+
+``` {.java}
+ApacheHttpRequest requestBuilder = ApacheHttpRequest.newBuilder();
+MultipartEntityBuilder multipartEntityBuilder = MultipartEntityBuilder.create()
+HttpEntity httpEntity = multipartEntityBuilder.build()
+
+ApacheHttpRequest httpRequest= requestBuilder
+      .uri("<your uri>")
+      .httpMethod(HttpMethod.POST)
+      .contentType("multipart/form-data")
+      .apacheEntity(httpEntity)
+      .build()
+```
