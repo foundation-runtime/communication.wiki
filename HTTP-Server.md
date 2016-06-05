@@ -319,7 +319,7 @@ PingFilter
 </td>
 <td>
 Determines whether the 'Ping Filter' is enabled or not. <b>Default value
-is: true</b>.
+is: true</b>. When the filter is disabled a PingServlet is automatically registered for the '/probe' uri which will respond with 200 OK without any header set on request.
 
 </td>
 </tr>
