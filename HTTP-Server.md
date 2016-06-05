@@ -269,13 +269,12 @@ Following are the filter configurations:
 <div style="page-break-inside: avoid;">
 <table border="1" cellpadding="3">
 <tr>
-<th width="10%">
+<th width="100">
 Filter
-
 </th>
-<th width="10%">
+<th width="100">
 Key</th>
-<th width="80%">
+<th width="1000">
 Description</th>
 </tr>
 <tr>
