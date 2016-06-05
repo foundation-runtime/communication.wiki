@@ -266,7 +266,7 @@ Set to true if you want the client to work with a Service Directory. If you have
 Foundation communication provides a set of filters to the HTTP server.
 Following are the filter configurations:
 
-<div style="page-break-inside: avoid;">
+
 <table border="1" cellpadding="3">
 <tr>
 <th width="10">
@@ -643,7 +643,7 @@ response to the preflight
 </td>
 </tr>
 </table>
-</div>
+
 ### HTTPS Support
 
 Use the overloads in the Factory API to pass in the keystore and
