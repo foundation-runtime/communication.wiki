@@ -267,7 +267,7 @@ Foundation communication provides a set of filters to the HTTP server.
 Following are the filter configurations:
 
 
-<table border="1" cellpadding="3" width="100%">
+<table border="1" cellpadding="3" style="width: 200px">
 <tr>
 <th width="10">
 Filter
