@@ -267,7 +267,14 @@ Foundation communication provides a set of filters to the HTTP server.
 Following are the filter configurations:
 
 
-<table border="1" cellpadding="3" style="width: 200px">
+<style>
+[id=FilterConfiguration] th:nth-of-type(2) {
+    width:10%;
+}
+
+</style>
+
+<table id="FilterConfiguration" border="1" cellpadding="3" style="width: 200px">
 <tr>
 <th width="10">
 Filter
