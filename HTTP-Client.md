@@ -207,7 +207,7 @@ section for more info</a></b>
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;.numberOfRetries</span>
+<span>&lt;apiName&gt;.numberOfAttempts</span>
 
 </td>
 <td>
