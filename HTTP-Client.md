@@ -207,7 +207,7 @@ section for more info</a></b>
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;.numberOfAttempts</span>
+<span>&lt;apiName&gt;.http.numberOfAttempts</span>
 
 </td>
 <td>
@@ -220,7 +220,7 @@ failure to be sure that it failed for something that was not random.
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;.retryDelay</span>
+<span>&lt;apiName&gt;.http.retryDelay</span>
 
 </td>
 <td>
@@ -234,7 +234,7 @@ value is: 500</b>.
 </tr>
 <tr>
 <td>
-<span>&lt;apiName&gt;.waitingTime</span>
+<span>&lt;apiName&gt;.http.waitingTime</span>
 
 </td>
 <td>
