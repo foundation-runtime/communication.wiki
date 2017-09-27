@@ -329,7 +329,7 @@ Set to true if you want the client to follow redirects automatically.<b>Default 
 <tr>
 <td>&lt;apiName&gt;.http.enforceTLS</td>
 <td>
-For SSL support.Set to true if an exception should be thrown if the client fails to support SSL.  
+For SSL support. Set to true if an exception should be thrown if the client fails to support SSL.  
 <BR>Default value is: false
 </td>
 </tr>
@@ -371,7 +371,8 @@ want (usually, you should at least override the port).
 
 You can pass in the configuration a keystore path and password and
 truststore path and password. Doing so will enable client side ssl
-support.
+support. To enforce ssl support, set enforceTLS to true. Doing so 
+will cause an exception to be thrown if ssl configuration fails.
 
 # Monitoring
 
