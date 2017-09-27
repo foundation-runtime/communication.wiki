@@ -329,8 +329,8 @@ Set to true if you want the client to follow redirects automatically.<b>Default 
 <tr>
 <td>&lt;apiName&gt;.http.enforceTLS</td>
 <td>
-For SSL support.Set to true if an exception should be thrown if the client fails to support SSL. &emsp;&emsp;    
-<b>Default value is: false</b>.
+For SSL support.Set to true if an exception should be thrown if the client fails to support SSL.  
+<b>&nbsp;&nbsp;&nbsp;&nbsp;Default value is: false</b>.
 </td>
 </tr>
 <tr>
