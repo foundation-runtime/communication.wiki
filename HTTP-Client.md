@@ -327,6 +327,10 @@ Set to true if you want the client to follow redirects automatically.<b>Default 
 <td>For SSL support. Trust-store file password.</td>
 </tr>
 <tr>
+<td>&lt;apiName&gt;.http.enforceTLS</td>
+<td>For SSL support.Set to true if an exception should be thrown if the client fails to support SSL<b>Default value is: false</b>. </td>
+</tr>
+<tr>
 <td>service.sd.host</td>
 <td>Set the host for a service directory server that implements the sd-api</td>
 </tr>
